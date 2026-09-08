@@ -228,7 +228,7 @@ systemd-resolvconf
 # DRIVERS WI-FI (BROADCOM)
 # =========================================================
 b43-fwcutter
-broadcom-wl
+# broadcom-wl
 
 # =========================================================
 # BLUETOOTH
@@ -244,6 +244,7 @@ mesa
 vulkan-radeon
 vulkan-intel
 libglvnd
+kscreen
 
 # =========================================================
 # INSTALLER
@@ -255,3 +256,4 @@ arqos-installer
 # GNOME(temporary)
 # =========================================================
 # gnome
+#arqos-hypr

@@ -14,7 +14,7 @@ amd-ucode
 intel-ucode
 
 # =========================================================
-# BOOTLOADER / EFI
+# BOOTLOADER / EFI / BOOT
 # =========================================================
 grub
 efibootmgr
@@ -22,7 +22,7 @@ os-prober
 refind
 syslinux
 edk2-shell
-# plymouth
+plymouth
 
 # =========================================================
 # FILE SYSTEM / STORAGE
@@ -195,9 +195,11 @@ sddm-sugar-candy-git
 # chili-sddm-theme
 konsole
 xdg-utils
-xorg
+xorg-server
+xorg-xwayland
 xorg-xinit
-kwin-x11
+xf86-input-libinput
+kwin
 xdg-desktop-portal-kde
 kvantum
 plasma-pa
@@ -243,8 +245,10 @@ bluedevil
 mesa
 vulkan-radeon
 vulkan-intel
+vulkan-nouveau
 libglvnd
 kscreen
+vulkan-icd-loader
 
 # =========================================================
 # INSTALLER
